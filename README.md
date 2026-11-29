@@ -1,4 +1,4 @@
-# Audio Player
+# CITi Audio Player
 
 Browser audio player built with plain JavaScript, HTML and CSS. It plays a fixed playlist with cover art, a clickable progress bar and track controls.
 
@@ -20,8 +20,8 @@ Browser audio player built with plain JavaScript, HTML and CSS. It plays a fixed
 
 ### Installation
 ```bash
-git clone git@github.com:IgrPhillipe/pta-audioplayer.git
-cd pta-audioplayer
+git clone git@github.com:IgrPhillipe/citi-audio-player.git
+cd citi-audio-player
 ```
 
 The original MP3 files were removed for copyright reasons; only the cover images remain in `audio/`. The playlist in `scripts/data.js` expects these files in the `audio/` folder at the repository root:
@@ -48,4 +48,4 @@ styles/    player and progress bar styles
 ```
 
 ## Context
-Built in late 2020 for the JavaScript challenge of the CITi selection process. No longer maintained. The [GitHub Pages deploy](https://igrphillipe.github.io/pta-audioplayer/) no longer has the audio files, so it shows the player without sound.
+Built in late 2020 for the JavaScript challenge of the CITi selection process. No longer maintained. The [GitHub Pages deploy](https://igrphillipe.github.io/citi-audio-player/) no longer has the audio files, so it shows the player without sound.
